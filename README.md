@@ -19,7 +19,8 @@
 <p></p>
 
 [![GitHub](badges/github.svg)](https://github.com/dn1t)
-[![solved.ac](badges/solved-ac.svg)](https://solved.ac/profile/thoratica)
+[![Instagram](badges/instagram.svg)](https://instagram.com/dnlt.ek)
+[![solved.ac](badges/solved-ac.svg)](https://solved.ac/profile/dnlt)
 [![Apple Music](badges/apple-music.svg)](https://music.apple.com/profile/dnlt)
 
 <!--
